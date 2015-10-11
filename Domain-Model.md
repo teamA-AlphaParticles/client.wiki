@@ -1,1 +1,1 @@
-![(https://drive.google.com/a/students.calvin.edu/file/d/0Bxvta65_YvkecWRSYm9PUVh1NjQ/view?usp=sharing)]
+![](https://drive.google.com/a/students.calvin.edu/file/d/0Bxvta65_YvkecWRSYm9PUVh1NjQ/view?usp=sharing)
