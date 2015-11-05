@@ -1,1 +1,2 @@
 ![](https://trello-attachments.s3.amazonaws.com/56180300255f2407183652c0/653x333/2a05966894bc5f797c20bf1250b89c4e/kim_domain_model.png)
+We are planning on each team having exactly two accounts (one admin and one shared user account), but we are implementing it so that each team can have 0 to many accounts.
