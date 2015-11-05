@@ -1,11 +1,15 @@
-Our KIM App should be available and accessible to anyone who has an Android device with the app
-downloaded on it, has an internet connection, and knows a username and password for the app.
-Information about specific stocks will be updated automatically through the internet so that
-information should be quite accurate and up-to-date. The specific stocks shown and the weekly
-stock pitch will be updated by KIM leadership/sector heads via administrator accounts, so that
-information will be as accurate and up-to-date as the leadership makes it (ideally they will
-update it weekly). It should work well when all 50 members of KIM are using it simultaneously
-and it should work on a variety of screen sizes and devices. It should look nice and be intuitive
-to use. Users should be able to easily find and sort information about KIM stocks and should be
-able to find and read training materials and that week’s stock pitch. It should crash as little
-as possible and run as quickly as possible without using an extensive amount of resources.
+Usability:
+•	A new user should be able to understand and use all the not-admin features of the application after five minutes of training from an experienced user.
+•	A new admin user should be able to understand and use all of the admin features of the application after five minutes of training from an experienced admin.
+•	Information about the app will be available in an “About” page in the menu.
+Reliability
+•	It should work wherever the user has internet access.
+•	It should crash as infrequently as possible.
+Performance
+•	Pages should load within 4 seconds.
+•	It should use as few resources as possible.
+•	It should not crash or take longer than 4 seconds to load pages when all 50 members of KIM are using the app.
+Supportability
+•	It should work on Android devices.
+•	It should display correctly on a variety of screen sizes.
+•	The app will be maintained by the Alpha Particles at least until the semester is over.
