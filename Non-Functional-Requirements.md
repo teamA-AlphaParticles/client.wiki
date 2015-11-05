@@ -1,4 +1,4 @@
-Usability:
+**Usability:**
 
 •	A new user should be able to understand and use all the not-admin features of the application after no more than five minutes of training from an experienced user.
 
@@ -6,13 +6,13 @@ Usability:
 
 •	Information about the app will be available in an “About” page in the menu.
 
-Reliability:
+**Reliability:**
 
 •	It should work wherever the user has normal internet access.
 
 •	The user should not be able to make the app crash.
 
-Performance
+**Performance:**
 
 •	Pages should load within 6 seconds under normal circumstances.
 
@@ -20,7 +20,7 @@ Performance
 
 •	It should perform normally while up to fifty users are using it.
 
-Supportability
+**Supportability:**
 
 •	It should work on Android devices.
 
