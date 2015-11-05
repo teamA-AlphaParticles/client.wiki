@@ -1,1 +1,1 @@
-![](https://trello-attachments.s3.amazonaws.com/56180300255f2407183652c0/653x333/22862a394530de683707904958d382d7/DomainModel.png)
+![](https://trello-attachments.s3.amazonaws.com/56180300255f2407183652c0/653x333/2a05966894bc5f797c20bf1250b89c4e/kim_domain_model.png)
