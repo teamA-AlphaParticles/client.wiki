@@ -1,23 +1,24 @@
 Usability:
 
-•	A new user should be able to understand and use all the not-admin features of the application after five minutes of training from an experienced user.
+•	A new user should be able to understand and use all the not-admin features of the application after no more than five minutes of training from an experienced user.
 
-•	A new admin user should be able to understand and use all of the admin features of the application after five minutes of training from an experienced admin.
+•	A new admin user should be able to understand and use all of the admin features of the application after no more than five minutes of training from an experienced admin.
 
 •	Information about the app will be available in an “About” page in the menu.
-Reliability
 
-•	It should work wherever the user has internet access.
+Reliability:
 
-•	It should crash as infrequently as possible.
+•	It should work wherever the user has normal internet access.
+
+•	The user should not be able to make the app crash.
 
 Performance
 
-•	Pages should load within 4 seconds.
+•	Pages should load within 6 seconds under normal circumstances.
 
-•	It should use as few resources as possible.
+•	It should work on an Android phone.
 
-•	It should not crash or take longer than 4 seconds to load pages when all 50 members of KIM are using the app.
+•	It should perform normally while up to fifty users are using it.
 
 Supportability
 
