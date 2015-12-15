@@ -1,1 +1,1 @@
-![](https://trello-attachments.s3.amazonaws.com/5661f69740d88683ce33fb20/743x553/2b4b6bd46a7acba1b7db39bcaa6ea60d/cs_262_deployment_diagram.png)
+![](https://trello-attachments.s3.amazonaws.com/5661f69740d88683ce33fb20/743x553/f9601d793d932b8bdc707801ba2964f9/cs_262_deployment_diagram_2.png)
