@@ -23,14 +23,23 @@ Before we begin, do you have any questions for us?
 2. Home page – Log in to the app by typing “Materials” as the username, and let us know your first impression about what you see after that. Do you understand what this page is about? Is the information provided here clear enough to give you general information about the current portfolio status?
 
 3. General Tasks - I’ll ask you to do some of the following tasks, depending upon how much time we have together:
+
 a) Can you find Beka’s Stock quickly?
+
 b) Alright, now can you find Chicken stock?
+
 c) Stock’s usually have information about current price, find the current price of chicken stock.
+
 d) Find out which stock’s price went up.
+
 e) At what price did the club purchase the Thor stock?
+
 f) You are a new member of the club, and you need to go over the training manual, find it.
+
 g) You need to go over the stock pitch for this week, to help you format your sector’s own. Find the stock pitch.
+
 h) You are done using the app, and for security reasons, you need to log out. Try to do that.
+
 
 4. Final observations - Do you have any final observations on the app? Would you consider using it?
 
