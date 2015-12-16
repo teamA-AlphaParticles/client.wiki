@@ -17,6 +17,7 @@ Are you a member of any clubs? If so, how is information shared within the club?
 Before we begin, do you have any questions for us?
 
 **The Test**
+
 1. Reaction on the login screen – Tell us your general impression about the app, the user interface, color, and design. Is it attractive? Does it look professional? Is it clear what you need to do in this page/activity?
 
 2. Home page – Log in to the app by typing “Materials” as the username, and let us know your first impression about what you see after that. Do you understand what this page is about? Is the information provided here clear enough to give you general information about the current portfolio status?
