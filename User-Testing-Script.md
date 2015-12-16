@@ -41,7 +41,7 @@ g) You need to go over the stock pitch for this week, to help you format your se
 h) You are done using the app, and for security reasons, you need to log out. Try to do that.
 
 
- 4. Final observations - Do you have any final observations on the app? Would you consider using it?
+Final observations - Do you have any final observations on the app? Would you consider using it?
 
 Thanks
 Thank you very much for your willingness to help us test the new KIM App.  The app is brand new, so we appreciate your help in fixing it up.
